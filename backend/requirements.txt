@@ -1,0 +1,16 @@
+# Pinned to the versions verified on Python 3.14. Note this is the LangChain
+# 1.x line (not the 0.x most tutorials assume) — the API surface differs, and
+# the code is written against 1.x deliberately.
+fastapi==0.138.0
+uvicorn==0.49.0
+python-dotenv==1.2.2
+pydantic==2.13.4
+openai==2.43.0
+langchain==1.3.11
+langchain-core==1.4.8
+langchain-openai==1.3.3
+langgraph==1.2.6
+tiktoken==0.13.0
+
+# Test/eval tooling (pytest runs the keyless plumbing + metric-logic suites).
+pytest==9.1.1
