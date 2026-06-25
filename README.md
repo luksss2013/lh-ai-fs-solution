@@ -10,6 +10,10 @@ only half the job; the other half is refusing to invent findings and saying
 "could not verify" when that is the honest answer. The architecture, the prompts,
 and the eval all enforce that.
 
+If you only read three things: `backend/agents/agents.py` (the grounding guard
+is there), `backend/evals/metrics.py` (what "precision" and "recall" actually
+mean here), and `docs/reflection.md` (what I'd change). The rest is plumbing.
+
 ---
 
 ## Quick start
